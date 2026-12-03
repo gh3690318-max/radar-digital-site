@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://SEU-DOMINIO/sitemap.xml
+Sitemap: https://radar-digital-site.gh3690318.workers.dev/sitemap.xml
