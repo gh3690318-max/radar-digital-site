@@ -7,3 +7,25 @@
 .tool{background:linear-gradient(145deg,#142541,#0c1525);border:1px solid #365071;border-radius:24px;padding:clamp(20px,4vw,38px)}.step{display:none}.step.active{display:block}.step h3{font:600 1.55rem 'Space Grotesk';margin:8px 0 20px}.options{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.option{background:#0d1829;border:1px solid #344b69;color:var(--text);padding:16px;border-radius:13px;text-align:left;cursor:pointer;font:inherit}.option:hover,.option.selected{border-color:var(--cyan);background:#183047}.progress{height:5px;background:#273b57;border-radius:9px;margin:18px 0 28px;overflow:hidden}.progress span{display:block;height:100%;background:linear-gradient(90deg,var(--blue),var(--cyan));width:25%;transition:width .2s}.result{display:none}.result.show{display:block}.resultbox{background:#0a1423;border:1px solid #365071;border-radius:16px;padding:22px;margin-top:15px}.resultbox strong{color:var(--cyan)}.criteria{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin-top:20px}.criterion{background:#0c1728;border:1px solid var(--line);padding:13px;border-radius:13px}.criterion b{display:block;color:var(--cyan);font-size:.85rem}.criterion small{color:var(--muted)}.catalog-empty{border:1px dashed #47607d;border-radius:18px;padding:26px;text-align:center;background:#101b2b}.catalog-empty .big{font:600 1.4rem 'Space Grotesk'}.footer{border-top:1px solid #ffffff18;padding:30px 0;color:var(--muted);font-size:.88rem}.footerlinks{display:flex;gap:18px;flex-wrap:wrap;margin-top:10px}.footer a{color:#b7c8e2}.disclosure{font-size:.86rem;color:#b7c4d8;background:#111d30;border-left:3px solid var(--gold);padding:13px 16px;border-radius:0 10px 10px 0}.article{max-width:820px;margin:60px auto;padding:0 20px}.article h1{font:700 clamp(2.4rem,5vw,4rem)/1.05 'Space Grotesk'}.article p{color:#c2cde0}.article li{margin:8px 0;color:#c2cde0}
 @media(max-width:850px){.hero{grid-template-columns:1fr;padding-top:60px}.visual{min-height:330px}.cards{grid-template-columns:1fr 1fr}.criteria{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:580px){.wrap{width:min(100% - 28px,var(--max))}.nav{align-items:flex-start}.navlinks{gap:10px;flex-wrap:wrap;justify-content:flex-end}.navlinks a:not(.lang){display:none}.hero{padding:52px 0 40px}.hero h1{font-size:3.1rem}.cards,.options{grid-template-columns:1fr}.visual{min-height:300px}.radar-ring{width:200px;height:200px}.section{padding:46px 0}}
+
+
+/* Compatibility styles for localized landing pages */
+.section{scroll-margin-top:24px}
+.nav>div{display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+.nav>div a{text-decoration:none;color:var(--muted);font-size:.9rem}
+.nav>div a:hover{color:var(--text)}
+.button{display:inline-flex;align-items:center;justify-content:center;padding:13px 19px;border:0;border-radius:12px;background:linear-gradient(120deg,#4f86ed,#4fc7bd);color:#06111d;text-decoration:none;font-weight:800;cursor:pointer;font:700 1rem 'DM Sans',sans-serif}
+.button:hover{filter:brightness(1.08);transform:translateY(-1px)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:16px}
+.tag{display:inline-block;color:var(--cyan);font-size:.76rem;letter-spacing:.16em;font-weight:700;text-transform:uppercase}
+.quiz{max-width:760px;display:grid;gap:12px;background:linear-gradient(145deg,#142541,#0c1525);border:1px solid #365071;border-radius:24px;padding:clamp(20px,4vw,34px)}
+.quiz label{font-weight:700;color:#dce7f8;margin-top:6px}
+.quiz select{width:100%;padding:13px 14px;border:1px solid #344b69;border-radius:11px;background:#0d1829;color:var(--text);font:inherit}
+.quiz select:focus,.button:focus-visible,a:focus-visible{outline:2px solid var(--cyan);outline-offset:3px}
+.quiz-result{display:none;margin-top:14px;padding:18px;border:1px solid #365071;border-radius:14px;background:#0a1423}
+.quiz-result.show{display:block}
+.quiz-result li{margin:8px 0;color:#c2cde0}
+.notice{border-left:3px solid var(--gold);padding:14px 17px;background:#111d30;border-radius:0 12px 12px 0;color:#c2cde0}
+footer{border-top:1px solid #ffffff18;padding:28px 0;margin-top:30px;color:var(--muted);font-size:.9rem}
+footer a{color:#b7c8e2;text-decoration:none;margin-right:12px}
+@media(max-width:580px){.nav>div{gap:10px}.nav>div a{font-size:.82rem}.quiz{padding:18px}}
