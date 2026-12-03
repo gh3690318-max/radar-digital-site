@@ -1,4 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://SEU-DOMINIO/</loc></url><url><loc>https://SEU-DOMINIO/br/</loc></url><url><loc>https://SEU-DOMINIO/en/</loc></url>
+  <url><loc>https://radar-digital-site.gh3690318.workers.dev/</loc></url>
+  <url><loc>https://radar-digital-site.gh3690318.workers.dev/br/</loc></url>
+  <url><loc>https://radar-digital-site.gh3690318.workers.dev/br/criterios.html</loc></url>
+  <url><loc>https://radar-digital-site.gh3690318.workers.dev/br/divulgacao.html</loc></url>
+  <url><loc>https://radar-digital-site.gh3690318.workers.dev/br/privacidade.html</loc></url>
+  <url><loc>https://radar-digital-site.gh3690318.workers.dev/en/</loc></url>
+  <url><loc>https://radar-digital-site.gh3690318.workers.dev/en/standards.html</loc></url>
+  <url><loc>https://radar-digital-site.gh3690318.workers.dev/en/disclosure.html</loc></url>
+  <url><loc>https://radar-digital-site.gh3690318.workers.dev/en/privacy.html</loc></url>
 </urlset>
